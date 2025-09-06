@@ -1,0 +1,15 @@
+numerical_methods_app/
+├── main.py
+├── numerical_methods/
+│   ├── __init__.py
+│   ├── newton_method.py
+│   ├── nonlinear_system.py
+│   └── optimization.py
+├── utils/
+│   ├── __init__.py
+│   ├── plot_utils.py
+│   └── data_utils.py
+├── requirements.txt
+├── Dockerfile
+├── docker-compose.yml
+└── README.md
